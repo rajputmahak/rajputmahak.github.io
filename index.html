@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Mahak Rajput — BCA Data Science student, exploring machine learning, deep learning and data science.">
+<title>Mahak Rajput | Data Science Portfolio</title>
+<style>
+:root{--bg:#0b1020;--panel:#121a2e;--panel2:#17223a;--text:#edf2ff;--muted:#aab6d3;--accent:#8b9cff;--accent2:#70e1d1;--line:rgba(255,255,255,.11);--shadow:0 18px 50px rgba(0,0,0,.22)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(circle at 80% 0%,#1c2850 0,transparent 32%),var(--bg);color:var(--text);font:16px/1.65 Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,sans-serif}a{color:inherit;text-decoration:none}.wrap{width:min(1080px,calc(100% - 40px));margin:auto}
+header{position:sticky;top:0;z-index:10;background:rgba(11,16,32,.82);backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}nav{height:70px;display:flex;align-items:center;justify-content:space-between}.brand{font-weight:800;letter-spacing:.3px}.brand span{color:var(--accent2)}.navlinks{display:flex;gap:24px;color:var(--muted);font-size:14px}.navlinks a:hover{color:var(--text)}.menu{display:none;background:none;border:1px solid var(--line);color:var(--text);padding:7px 10px;border-radius:9px}
+.hero{padding:94px 0 80px;display:grid;grid-template-columns:1.35fr .65fr;gap:40px;align-items:center}.eyebrow{color:var(--accent2);font-weight:700;text-transform:uppercase;letter-spacing:2px;font-size:12px}.hero h1{font-size:clamp(42px,7vw,72px);line-height:1.06;letter-spacing:-2.5px;margin:15px 0}.hero h1 span{background:linear-gradient(90deg,var(--accent),var(--accent2));-webkit-background-clip:text;background-clip:text;color:transparent}.hero p{color:var(--muted);max-width:620px;font-size:18px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}.btn{padding:12px 18px;border-radius:12px;font-weight:700;border:1px solid var(--line);display:inline-flex;align-items:center;gap:8px}.btn.primary{background:linear-gradient(100deg,#8292ff,#69dcca);color:#08111f;border:0}.btn:hover{transform:translateY(-2px)}.hero-card{background:linear-gradient(145deg,rgba(139,156,255,.2),rgba(112,225,209,.08));border:1px solid var(--line);border-radius:26px;padding:28px;box-shadow:var(--shadow)}.initials{width:100px;height:100px;border-radius:28px;background:linear-gradient(135deg,var(--accent),var(--accent2));display:grid;place-items:center;color:#0a1322;font-size:36px;font-weight:900;margin-bottom:22px}.hero-card h3{margin:0 0 4px;font-size:22px}.hero-card p{font-size:14px;margin:0;color:var(--muted)}.mini{display:flex;gap:9px;flex-wrap:wrap;margin-top:20px}.pill{font-size:12px;color:#dce5ff;border:1px solid var(--line);padding:6px 10px;border-radius:99px;background:rgba(255,255,255,.04)}
+section{padding:66px 0;scroll-margin-top:75px}.section-head{margin-bottom:28px}.section-head .eyebrow{font-size:11px}.section-head h2{font-size:clamp(28px,4vw,38px);letter-spacing:-1px;margin:5px 0}.section-head p{color:var(--muted);margin:0;max-width:680px}.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}.card{background:linear-gradient(150deg,var(--panel),rgba(18,26,46,.72));border:1px solid var(--line);border-radius:18px;padding:24px;box-shadow:var(--shadow)}.card h3{margin:0 0 8px;font-size:19px}.card p{color:var(--muted);margin:0}.tagrow{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px}.tag{font-size:12px;background:rgba(139,156,255,.12);color:#cbd4ff;border:1px solid rgba(139,156,255,.2);padding:5px 9px;border-radius:8px}
+.skills{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.skill{background:var(--panel);border:1px solid var(--line);padding:18px;border-radius:14px}.skill strong{display:block}.skill span{font-size:13px;color:var(--muted)}
+.project-top{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:12px}.project-num{color:var(--accent2);font-size:13px;font-weight:800;letter-spacing:1px}.project-card{min-height:230px;display:flex;flex-direction:column}.project-card .tagrow{margin-top:auto;padding-top:20px}
+.timeline{border-left:1px solid rgba(139,156,255,.45);margin-left:8px;padding-left:24px}.timeline-item{position:relative;padding:0 0 26px}.timeline-item:before{content:"";position:absolute;left:-30px;top:8px;width:10px;height:10px;border-radius:50%;background:var(--accent2);box-shadow:0 0 0 5px rgba(112,225,209,.12)}.timeline-item h3{margin:0}.timeline-item p{margin:3px 0;color:var(--muted)}.year{font-size:12px;color:var(--accent2);font-weight:700}
+.contact{display:grid;grid-template-columns:1fr 1fr;gap:18px}.contact a{color:var(--accent2);overflow-wrap:anywhere}.contactline{padding:12px 0;border-bottom:1px solid var(--line)}footer{border-top:1px solid var(--line);padding:25px 0;color:var(--muted);font-size:13px;text-align:center}
+@media(max-width:760px){.hero{grid-template-columns:1fr;padding:65px 0 45px}.hero-card{max-width:420px}.navlinks{display:none;position:absolute;top:70px;left:0;right:0;background:#10182b;padding:18px 22px;flex-direction:column;gap:14px;border-bottom:1px solid var(--line)}.navlinks.open{display:flex}.menu{display:block}.grid,.contact{grid-template-columns:1fr}.skills{grid-template-columns:repeat(2,1fr)}section{padding:48px 0}}
+@media(max-width:420px){.skills{grid-template-columns:1fr}.wrap{width:min(100% - 28px,1080px)}}
+</style>
+</head>
+<body>
+<header><nav class="wrap">
+  <a class="brand" href="#home">MAHAK<span>.</span></a>
+  <button class="menu" aria-label="Toggle navigation" onclick="document.querySelector('.navlinks').classList.toggle('open')">Menu</button>
+  <div class="navlinks"><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#education">Education</a><a href="#contact">Contact</a></div>
+</nav></header>
+<main>
+<div class="wrap hero" id="home">
+  <div>
+    <div class="eyebrow">BCA Data Science Student</div>
+    <h1>Hi, I'm <span>Mahak Rajput.</span></h1>
+    <p>I'm an undergraduate student at GLA University, Mathura, interested in data science, machine learning and computer vision. I enjoy learning how data and intelligent systems can solve real-world problems.</p>
+    <div class="actions">
+      <a class="btn primary" href="#projects">Explore my projects ↗</a>
+      <a class="btn" href="#contact">Get in touch</a>
+    </div>
+  </div>
+  <aside class="hero-card">
+    <div class="initials">MR</div>
+    <h3>Mahak Rajput</h3>
+    <p>Data Science Learner · Mathura, India</p>
+    <div class="mini"><span class="pill">Machine Learning</span><span class="pill">Deep Learning</span><span class="pill">Data Science</span></div>
+  </aside>
+</div>
+
+<section id="about"><div class="wrap">
+  <div class="section-head"><div class="eyebrow">A little about me</div><h2>About Me</h2><p>Building a strong foundation in data science through coursework, projects and continuous learning.</p></div>
+  <div class="card"><p>I'm pursuing a Bachelor of Computer Applications (BCA) in Data Science at GLA University, Mathura. My areas of interest include machine learning, deep learning, computer vision and neural networks. I have worked on academic projects involving satellite data analysis and image-based art style classification. I am keen to keep developing my technical skills and gain practical experience.</p></div>
+</div></section>
+
+<section id="skills"><div class="wrap">
+  <div class="section-head"><div class="eyebrow">What I'm learning</div><h2>Technical Skills</h2><p>Current skill levels are shown transparently as beginner/basic.</p></div>
+  <div class="skills">
+    <div class="skill"><strong>Python</strong><span>Basic</span></div>
+    <div class="skill"><strong>Java</strong><span>Basic</span></div>
+    <div class="skill"><strong>SQL</strong><span>Basic</span></div>
+    <div class="skill"><strong>Machine Learning</strong><span>Academic knowledge</span></div>
+    <div class="skill"><strong>Deep Learning</strong><span>Academic knowledge</span></div>
+    <div class="skill"><strong>Computer Vision</strong><span>Academic knowledge</span></div>
+    <div class="skill"><strong>Data Science</strong><span>Academic knowledge</span></div>
+    <div class="skill"><strong>Neural Networks</strong><span>Academic knowledge</span></div>
+  </div>
+</div></section>
+
+<section id="projects"><div class="wrap">
+  <div class="section-head"><div class="eyebrow">Selected academic work</div><h2>Projects</h2><p>Projects listed from my resume. Source-code links can be added to each project after confirming the matching GitHub repositories.</p></div>
+  <div class="grid">
+    <article class="card project-card">
+      <div class="project-top"><span class="project-num">PROJECT 01</span><span class="pill">Jan 2026 – May 2026</span></div>
+      <h3>Multi-dimensional Remote Sensing Data Fusion for Land Cover Mapping</h3>
+      <p>Studied remote sensing data fusion techniques to integrate multidimensional satellite data for land cover classification. Analyzed satellite imagery and spectral information to identify vegetation, water bodies and built-up areas, and explored spectral indices and geospatial data processing.</p>
+      <div class="tagrow"><span class="tag">Remote Sensing</span><span class="tag">Satellite Imagery</span><span class="tag">Land Cover</span><span class="tag">Geospatial Data</span></div>
+    </article>
+    <article class="card project-card">
+      <div class="project-top"><span class="project-num">PROJECT 02</span><span class="pill">Aug 2024 – Dec 2024</span></div>
+      <h3>Image-Based Art Style Classification</h3>
+      <p>Classified artwork images into different art styles using convolutional neural networks (CNN) and deep learning techniques.</p>
+      <div class="tagrow"><span class="tag">CNN</span><span class="tag">Deep Learning</span><span class="tag">Image Classification</span></div>
+    </article>
+  </div>
+</div></section>
+
+<section id="education"><div class="wrap">
+  <div class="section-head"><div class="eyebrow">Academic background</div><h2>Education & Certification</h2></div>
+  <div class="grid">
+    <div class="card"><div class="timeline">
+      <div class="timeline-item"><span class="year">Undergraduate</span><h3>Bachelor of Computer Applications (Data Science)</h3><p>GLA University, Mathura</p></div>
+      <div class="timeline-item"><span class="year">2024</span><h3>Class XII · CBSE</h3><p>English medium · 68.3%</p></div>
+      <div class="timeline-item"><span class="year">2022</span><h3>Class X · CBSE</h3><p>English medium · 74.6%</p></div>
+    </div></div>
+    <div class="card"><h3>Certification</h3><p>Introduction to Generative AI Studio</p><div class="tagrow"><span class="tag">Generative AI</span><span class="tag">Learning</span></div></div>
+  </div>
+</div></section>
+
+<section id="contact"><div class="wrap">
+  <div class="section-head"><div class="eyebrow">Let's connect</div><h2>Contact Me</h2><p>I'm open to connecting about entry-level opportunities, learning and projects.</p></div>
+  <div class="contact">
+    <div class="card">
+      <div class="contactline"><strong>Email</strong><br><a href="mailto:rajputmahak025@gmail.com">rajputmahak025@gmail.com</a></div>
+      <div class="contactline"><strong>Phone</strong><br><a href="tel:+919259490265">+91 92594 90265</a></div>
+      <div class="contactline"><strong>Location</strong><br>Mathura, Uttar Pradesh, India</div>
+    </div>
+    <div class="card">
+      <div class="contactline"><strong>GitHub</strong><br><a href="https://github.com/rajputmahak" target="_blank" rel="noopener">github.com/rajputmahak ↗</a></div>
+      <div class="contactline"><strong>LinkedIn</strong><br><a href="https://www.linkedin.com/in/mahak-rajput-9b61a4326/" target="_blank" rel="noopener">Mahak Rajput on LinkedIn ↗</a></div>
+      <p style="color:var(--muted);font-size:13px;margin-top:16px">You can reach out by email or connect with me on LinkedIn.</p>
+    </div>
+  </div>
+</div></section>
+</main>
+<footer><div class="wrap">© <span id="year"></span> Mahak Rajput · Personal Portfolio</div></footer>
+<script>document.getElementById('year').textContent=new Date().getFullYear();document.querySelectorAll('.navlinks a').forEach(a=>a.addEventListener('click',()=>document.querySelector('.navlinks').classList.remove('open')));</script>
+</body></html>
